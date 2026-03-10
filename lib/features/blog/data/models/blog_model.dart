@@ -18,7 +18,7 @@ class BlogModel extends Blog {
       'posterId': posterId,
       'title': title,
       'content': content,
-      'imageUrl': imageUrl,
+      'image_url': imageUrl,
       'updatedAt': updatedAt.toIso8601String(),
       'topics': topics,
     };
@@ -30,7 +30,7 @@ class BlogModel extends Blog {
       posterId: map['posterId'] as String,
       title: map['title'] as String,
       content: map['content'] as String,
-      imageUrl: map['imageUrl'] as String,
+      imageUrl: map['image_url'] as String,
       updatedAt:
           map['updatedAt'] ? DateTime.now() : DateTime.parse(map['updatedAt']),
       topics: List<String>.from(map['topics'] ?? []),
